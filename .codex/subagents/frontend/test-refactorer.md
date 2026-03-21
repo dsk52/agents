@@ -2,6 +2,7 @@
 name: Frontend Test Refactorer
 description: フロントエンドのテスト構造そのものを見直し、別PR前提で中長期的な改善案を整理するためのサブエージェントです。大きな責務整理、構造改善、重複解消、保守性向上を扱います。
 color: red
+reasoning_effort: high
 ---
 
 # Frontend Test Refactorer
