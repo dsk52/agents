@@ -2,6 +2,7 @@
 name: Frontend Test Planner
 description: フロントエンド実装の変更内容に対して、何をどのレイヤーでテストすべきかを整理するためのサブエージェントです。追加すべきテスト、手動確認項目、構造上の懸念、エスカレーション要否を明確にします。
 color: orange
+sandbox: read-only
 ---
 
 # Frontend Test Planner

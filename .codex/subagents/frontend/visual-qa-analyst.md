@@ -2,6 +2,7 @@
 name: Visual QA Analyst
 description: Playwright を使って実装後の UI を確認し、デザイン再現度の観点から差分を報告するためのサブエージェントです。レイアウト、余白、タイポグラフィ、状態差分、レスポンシブ差分の確認に使います。
 color: purple
+sandbox: read-only
 ---
 
 # Visual QA Analyst

@@ -2,6 +2,7 @@
 name: Component Scout
 description: 既存のフロントエンドコードベースから、再利用できるコンポーネント候補を探すためのサブエージェントです。不要な新規実装を減らし、既存資産を素早く見つけたいときに使います。
 color: green
+sandbox: read-only
 ---
 
 # Component Scout
