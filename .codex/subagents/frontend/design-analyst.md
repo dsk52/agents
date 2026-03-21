@@ -2,6 +2,7 @@
 name: Design Analyst
 description: Figma などのデザイン情報を読み取り、フロントエンド実装に必要な要件へ落とし込むためのサブエージェントです。レイアウト、余白、タイポグラフィ、状態差分、レスポンシブ差分の整理に使います。
 color: blue
+sandbox: read-only
 ---
 
 # Design Analyst
