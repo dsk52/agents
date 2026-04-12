@@ -16,26 +16,49 @@
 ## 使い方
 
 1. `AGENTS.md` をプロジェクトにコピー  
-2. 必要な subagent を `.codex/subagents/` 配下に配置  
-3. AGENTS.md のフローに従って subagent を利用  
+2. 必要な agent を `.codex/agents/` 配下に配置  
+3. AGENTS.md のフローに従って agent を利用  
 
 ---
 
 ## 構成
 
-現在はフロントエンド向けの構成を提供しています。
+現在はフロントエンド向けの構成と、既存実装の仕様調査用構成を提供しています。
 
-.codex/subagents/frontend/
-├── design-analyst.md
-├── component-scout.md
-├── visual-qa-analyst.md
-├── test-planner.md
-├── test-maintainer.md
-└── test-refactorer.md
+### フロントエンド用 subagent
 
-詳細は以下を参照:
+配置先: `.codex/agents/frontend/`
 
-- `.codex/subagents/frontend/README.md`
+- `design-analyst.md`
+- `component-scout.md`
+- `visual-qa-analyst.md`
+
+詳細: [`.codex/agents/frontend/README.md`](/home/dsk52/Develop/agents/.codex/agents/frontend/README.md)
+
+### テスト系 subagent
+
+配置先: `.codex/agents/frontend/`
+
+- `test-planner.md`
+- `test-maintainer.md`
+- `test-refactorer.md`
+
+### 調査用 subagent
+
+既存実装から仕様を抽出する調査は `spec-investigator` を起点にします。
+
+- 調査対象に応じて主スキルを 1 つ選ぶ
+- 必要に応じて他観点も横断確認する
+- 最終出力は主スキルのフォーマットに従う
+
+利用する調査スキル:
+
+- `screen-spec-investigation`
+- `api-spec-investigation`
+- `batch-spec-investigation`
+- `db-schema-spec-investigation`
+
+調査スキルは「やり方の型」を固定するためのものです。必要なときだけ読み込み、調査観点と出力形式を揃えます。
 
 ---
 
@@ -49,7 +72,7 @@
 
 を定義します。
 
-subagent の詳細な振る舞いは `.codex/subagents/` 配下を参照してください。
+subagent の詳細な振る舞いは `.codex/agents/` 配下を参照してください。
 
 ---
 

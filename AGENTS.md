@@ -4,7 +4,7 @@
 
 ## 基本方針
 
-- 読み取り・整理は subagent に任せる
+- Figmaからのデザインの読み取り・整理は subagent に任せる
 - 実装はメインエージェントが主導する
 - 大きな変更は分離する（特にテストリファクタ）
 - 判断が必要な場合はエスカレーションする
@@ -44,9 +44,23 @@ Frontend Test Planner は必ず Alerts を返す。
 - `maintainer-needed`
 - `refactorer-needed`
 
-## Alerts の扱い
+### Alerts の扱い
 
 - `none` → そのまま進める
 - `review-needed` → 軽く確認して進める
 - `maintainer-needed` → Maintainer を呼ぶ
 - `refactorer-needed` → 別PRで対応
+
+## 既存実装の調査・調査方針
+
+- 既存実装から仕様を読み解くタスクでは、まず `spec-investigator` サブエージェントに調査を委譲する
+- `spec-investigator` は調査対象に応じて主となるスキルを選択して利用する
+- スキルは調査観点・チェックリスト・出力形式を統一するために使う
+- 推測ではなく根拠ベースで記述する
+- 確定情報と未確認事項を明確に分ける
+
+### 出力方針
+
+- Markdown形式で整理する
+- 根拠となるファイル・関数・コンポーネント・定義を必ず記載する
+- 画面/API/状態/権限/データ構造の観点を必要に応じて横断確認する
