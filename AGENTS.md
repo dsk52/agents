@@ -1,6 +1,6 @@
 # AGENTS.md
 
-このリポジトリでは、フロントエンド開発において subagent を役割分担で利用します。
+このリポジトリでは、フロントエンド開発とレビューにおいて subagent を役割分担で利用します。
 
 ## 基本方針
 
@@ -17,6 +17,11 @@
 - Frontend Test Maintainer
 - Frontend Test Refactorer
 - Visual QA Analyst
+- Frontend Reviewer
+- Backend Reviewer
+- Reliability Reviewer
+- QA Reviewer
+- Review Aggregator
 
 ## 推奨フロー
 
@@ -34,6 +39,22 @@
 
 ### 4. 構造改善（別PR）
 - Frontend Test Refactorer
+
+## レビュー向けフロー
+
+### 1. 専門レビュー（並列）
+- Frontend Reviewer
+- Backend Reviewer
+- Reliability Reviewer
+- QA Reviewer
+
+### 2. 取りまとめ
+- Review Aggregator
+
+### 3. 最終説明
+- Main Agent
+
+レビュー用 subagent の責務境界は `.codex/agents/review/README.md` を参照してください。
 
 ## Alerts
 

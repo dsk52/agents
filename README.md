@@ -1,6 +1,6 @@
 # agents
 
-フロントエンド開発向けの subagent テンプレート集です。
+開発支援向けの subagent テンプレート集です。
 
 複数の subagent を役割分担で使うことで、
 
@@ -16,16 +16,16 @@
 ## 使い方
 
 1. `AGENTS.md` をプロジェクトにコピー  
-2. 必要な subagent を `.codex/subagents/` 配下に配置  
+2. 必要な subagent を `.codex/agents/` 配下に配置  
 3. AGENTS.md のフローに従って subagent を利用  
 
 ---
 
 ## 構成
 
-現在はフロントエンド向けの構成を提供しています。
+現在はフロントエンド実装向けとレビュー向けの構成を提供しています。
 
-.codex/subagents/frontend/
+.codex/agents/frontend/
 ├── design-analyst.md
 ├── component-scout.md
 ├── visual-qa-analyst.md
@@ -33,9 +33,17 @@
 ├── test-maintainer.md
 └── test-refactorer.md
 
+.codex/agents/review/
+├── frontend-reviewer.md
+├── backend-reviewer.md
+├── reliability-reviewer.md
+├── qa-reviewer.md
+└── review-aggregator.md
+
 詳細は以下を参照:
 
-- `.codex/subagents/frontend/README.md`
+- `.codex/agents/frontend/README.md`
+- `.codex/agents/review/README.md`
 
 ---
 
@@ -49,7 +57,7 @@
 
 を定義します。
 
-subagent の詳細な振る舞いは `.codex/subagents/` 配下を参照してください。
+subagent の詳細な振る舞いは `.codex/agents/` 配下を参照してください。
 
 ---
 
