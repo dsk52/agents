@@ -41,10 +41,13 @@
 
 Codexネイティブのエージェント設定とSkillを使い、定型的なGit/GitHub操作を `git_operator` に委譲できます。
 
-- `.codex/agents/git-operator.toml`
+- `.codex/config.toml`
+- `.codex/agents/git-operator/`
 - `.agents/skills/git-github-operations/SKILL.md`
 
-対象プロジェクトに両方のディレクトリをコピーし、`AGENTS.md` の委譲ルールも追加してください。Codex CLI/アプリと `gh` CLI が利用可能で、GitHub認証が済んでいる必要があります。ユーザー共通で使う場合は、Codex公式ドキュメントで現在のユーザー設定ディレクトリとエージェント探索方法を確認して配置してください。プロジェクト設定はリポジトリ内の `.codex/agents/` を使います。
+コミット時の権限エラーへの対応と許可リストの例は、[エージェントの注意点](.codex/agents/git-operator/README.md) を参照してください。
+
+対象プロジェクトにエージェントと Skill を同じ相対パスで配置し、`.codex/config.toml` に `[agents.git_operator]` の設定を追加してください。プロジェクトを信頼済みにすると Codex がこの設定を読み込みます。`AGENTS.md` の委譲ルールも追加してください。Codex CLI/アプリと `gh` CLI が利用可能で、GitHub認証が済んでいる必要があります。ユーザー共通で使う場合は、Codex公式ドキュメントで現在のユーザー設定ディレクトリとエージェント探索方法を確認して配置してください。
 
 利用例: 「実装完了後、変更概要とテスト結果を添えて、コミットからPR作成までを `git_operator` に委譲して」
 
