@@ -1,0 +1,2 @@
+[agents.git_operator]
+config_file = "agents/git-operator/git-operator.toml"
