@@ -37,6 +37,19 @@
 
 - `.codex/subagents/frontend/README.md`
 
+### Git/GitHub 操作エージェント
+
+Codexネイティブのエージェント設定とSkillを使い、定型的なGit/GitHub操作を `git_operator` に委譲できます。
+
+- `.codex/agents/git-operator.toml`
+- `.agents/skills/git-github-operations/SKILL.md`
+
+対象プロジェクトに両方のディレクトリをコピーし、`AGENTS.md` の委譲ルールも追加してください。Codex CLI/アプリと `gh` CLI が利用可能で、GitHub認証が済んでいる必要があります。ユーザー共通で使う場合は、Codex公式ドキュメントで現在のユーザー設定ディレクトリとエージェント探索方法を確認して配置してください。プロジェクト設定はリポジトリ内の `.codex/agents/` を使います。
+
+利用例: 「実装完了後、変更概要とテスト結果を添えて、コミットからPR作成までを `git_operator` に委譲して」
+
+モデル名はCodexが利用できるモデルIDを指定します。この設定の `gpt-6-luna` は候補値であり、利用環境での提供可否を確認してください。指定モデルが利用できない場合に別モデルへ黙って切り替えないようエージェント指示に定めています。
+
 ---
 
 ## AGENTS.md について
